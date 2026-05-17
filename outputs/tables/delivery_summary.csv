@@ -1,0 +1,4 @@
+delivery_status,orders,avg_delivery_days
+Late,7827,31.05774881819343
+Not Delivered,2965,
+On-Time,88649,10.419745287594896

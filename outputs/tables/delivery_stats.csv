@@ -1,0 +1,9 @@
+order_status,avg_delivery_days,max_delivery_days,orders_count
+approved,,,2
+canceled,19.833333333333332,35.0,625
+created,,,5
+delivered,12.093604229294082,209.0,96478
+invoiced,,,314
+processing,,,301
+shipped,,,1107
+unavailable,,,609
